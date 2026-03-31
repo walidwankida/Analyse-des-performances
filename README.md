@@ -25,9 +25,9 @@ Prérequis:
 
   Génère trois figures :
   
-    Courbe de convergence d'un run unique (Run 1)
-    Superposition de 5 runs
-    Moyenne des runs avec enveloppe min/max
+  Courbe de convergence d'un run unique (Run 1)
+  Superposition de 5 runs
+  Moyenne des runs avec enveloppe min/max
 
 Étape 2 — Impact du type de problème et de la dimension
 
